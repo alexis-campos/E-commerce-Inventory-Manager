@@ -40,7 +40,7 @@ The system provides a fully interactive command-line interface (CLI) capable of 
 
 * "InventoryService.java": Main engine that validates business rules and orchestrates the data flow.
 
-* * "InventoryStatisticsService.java": A pure, decoupled calculation service dedicated exclusively to processing data streams for reporting.
+* "InventoryStatisticsService.java": A pure, decoupled calculation service dedicated exclusively to processing data streams for reporting.
 
 * "Main.java": The interactive CLI orchestrator.
 
